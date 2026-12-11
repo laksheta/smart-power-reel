@@ -8,6 +8,7 @@ A plug-in smart socket schedules an existing power reel or lets you switch it fr
 
 ## Project files
 
+- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic, screenshot, and reference measurements
 - [Bill of materials](bom/README.md) with quantities, prices and purchase links
 - [12 V bench schematic](schematic/README.md) with pin connections and checks
 - [Visual overview](visuals/README.md) with its full-size drawing

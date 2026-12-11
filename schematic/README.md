@@ -6,6 +6,8 @@ The plug-in arrangement is shown in the overview. This wiring diagram covers the
 
 [![Open full-size wiring schematic](wiring.svg)](wiring.svg)
 
+[Run the LTspice model or view its screenshot](ltspice/README.md)
+
 ## Connections
 
 | From | To | Notes |
