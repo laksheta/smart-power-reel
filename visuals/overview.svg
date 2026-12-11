@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="389" viewBox="0 0 900 389" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Smart Power Reel — Two independent setups</title><desc id="desc">Use the smart plug for the reel and a separate DC lamp for relay experiments.</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#284e93"/></marker></defs>
+<rect x="1" y="1" width="898" height="387" rx="16" fill="#fff" stroke="#b7c9d5"/>
+<rect x="1" y="1" width="898" height="7" rx="3" fill="#284e93"/>
+<text x="28" y="44" fill="#16283a" font-size="26" font-weight="700">Two independent setups</text>
+<text x="28" y="69" fill="#42596d" font-size="15">Use the smart plug for the reel and a separate DC lamp for relay experiments.</text>
+<rect x="27" y="96" width="846" height="113" rx="8" fill="#edf4fb" stroke="none" stroke-width="1.6"/>
+<text x="44" y="122" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">Plug-in installation</text>
+<rect x="43" y="136" width="180" height="55" rx="8" fill="white" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="133" y="160.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">Wall socket</text>
+<text x="133" y="181.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Compatible earth</text>
+<rect x="249" y="136" width="180" height="55" rx="8" fill="white" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="339" y="160.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">Smart plug</text>
+<text x="339" y="181.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Tapo schedules</text>
+<rect x="455" y="136" width="180" height="55" rx="8" fill="white" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="545" y="160.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">Power reel</text>
+<text x="545" y="181.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Fully unwound</text>
+<rect x="661" y="136" width="180" height="55" rx="8" fill="white" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="751" y="160.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">Small load</text>
+<text x="751" y="181.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">First test</text>
+<polyline points="223,165 245,165" fill="none" stroke="#284e93" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="429,165 451,165" fill="none" stroke="#284e93" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="635,165 657,165" fill="none" stroke="#284e93" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="27" y="229" width="846" height="113" rx="8" fill="#f1f5f8" stroke="none" stroke-width="1.6"/>
+<text x="44" y="255" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">Independent DC bench setup</text>
+<rect x="43" y="269" width="180" height="55" rx="8" fill="white" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="133" y="293.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">ESP32</text>
+<text x="133" y="314.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">USB powered</text>
+<rect x="249" y="269" width="180" height="55" rx="8" fill="white" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="339" y="293.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">Relay circuit</text>
+<text x="339" y="314.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Fused 12 V</text>
+<rect x="455" y="269" width="180" height="55" rx="8" fill="white" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="545" y="293.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">LED lamp</text>
+<text x="545" y="314.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">12 V, ≤3 W</text>
+<polyline points="223,298 245,298" fill="none" stroke="#284e93" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="429,298 451,298" fill="none" stroke="#284e93" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+</svg>
