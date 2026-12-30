@@ -19,4 +19,4 @@ The 12 V relay circuit is modeled in LTspice. The test plan covers scheduling an
 ---
 
 **Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
-**Generated with** AI: Codex (OpenAI)
+**Generated with** AI: Codex (OpenAI), Gemini (Google)
